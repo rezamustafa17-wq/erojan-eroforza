@@ -1,0 +1,9 @@
+/* Tanda WhatsApp resmi: satu nomor untuk wellnesglow.com, eroforza.com, dan produk.wellnesglow.com.
+   Warna mengikuti teks footer tempatnya dipasang (currentColor), jadi cocok di footer gelap maupun terang. */
+.wa-resmi{display:flex;gap:14px;align-items:flex-start;margin:18px 0 6px;padding:14px 16px;border:1px solid color-mix(in srgb,currentColor 28%,transparent);border-radius:14px;text-align:left;font-size:14px;line-height:1.5}
+.wa-resmi img{flex:0 0 auto;width:56px;height:56px;border-radius:50%;object-fit:cover}
+.wa-resmi p{margin:0}
+.wa-resmi .wa-resmi-judul{font-weight:700}
+.wa-resmi .wa-resmi-isi{margin-top:4px;opacity:.85}
+.wa-resmi a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+@media (max-width:480px){.wa-resmi{gap:12px;padding:12px;font-size:13px}.wa-resmi img{width:48px;height:48px}}

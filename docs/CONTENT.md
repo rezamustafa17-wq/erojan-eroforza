@@ -61,3 +61,6 @@ Nomor tujuan WhatsApp di situs diganti dari 6281391939099 (0813-9193-9099) menja
 
 ## Keputusan pemilik — 24 November 2026 (nomor WhatsApp)
 Atas permintaan pemilik, nomor tujuan WhatsApp di situs dikembalikan dari 6289682110081 (0896-8211-0081) ke **6281391939099 (0813-9193-9099)**: tautan wa.me, teks kontak, JSON-LD, skrip AdCuan/pelacakan, dan pemeriksaan `scripts/project.py`. Nomor CS di AdCuan disamakan.
+
+## Keputusan pemilik — 11 Desember 2026 (satu nomor WhatsApp)
+Atas permintaan pemilik, semua iklan dan ketiga situs (eroforza.com, wellnesglow.com/dvn, produk.wellnesglow.com) memakai satu nomor: **6289682110081 (0896-8211-0081)**, profil WhatsApp "Wellnesglow". Tautan wa.me, teks kontak, JSON-LD, skrip AdCuan/pelacakan, `scripts/project.py`, dan `scripts/test-consent.cjs` disamakan. AdConfig AdCuan nomor 1 diarahkan ke CS 0081. Footer setiap halaman memuat kotak "WhatsApp resmi" (`#wa-resmi`) berisi foto profil, nomor, dan daftar ketiga situs; sengaja tanpa centang hijau agar tidak meniru lencana verifikasi resmi WhatsApp/Meta.
